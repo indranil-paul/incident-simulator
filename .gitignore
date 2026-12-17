@@ -1,0 +1,36 @@
+# Python cache
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Virtual environment
+.venv/
+env/
+venv/
+
+# Environment variables
+.env
+*.env.*
+
+# PyCharm
+.idea/
+*.iml
+*.iws
+*.ipr
+
+# VS Code and IDE settings
+.vscode/
+.idea/
+*.swp
+
+# Mac OS
+.DS_Store
+
+# SQLite database
+*.db
+*.sqlite3
+
+uv.lock
+
+# data Directory
+data/

@@ -1,0 +1,7 @@
+services:
+  production-simulator:
+    build: .
+    container_name: production-simulator
+    ports:
+      - "8000:8000"
+    restart: unless-stopped
